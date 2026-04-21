@@ -1,0 +1,27 @@
+.filtered-list {
+  width: 100%;
+  max-width: 420px;
+  margin: 1rem auto;
+  text-align: left;
+}
+
+.filtered-list__search {
+  margin-bottom: 0.75rem;
+}
+
+.filtered-list__list {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+}
+
+.filtered-list__item {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.filtered-list__empty {
+  color: #6c757d;
+  font-style: italic;
+  padding: 0.4rem 0;
+}
